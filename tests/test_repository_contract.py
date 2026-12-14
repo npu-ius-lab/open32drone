@@ -174,7 +174,11 @@ class RepositoryContractTests(unittest.TestCase):
             language_links = set(re.findall(r'<a href="(\./README[^"/]*\.md)">', text))
             self.assertEqual(language_links, {"./README.md", "./README_zh_CN.md"})
             images = re.findall(r'<img\s+src="([^"]+)"', text)
-            self.assertEqual(set(images), {"img/drone.PNG", "img/institute.png", "img/osrbot.png"})
+            self.assertEqual(set(images), {
+                "img/open32drone-assembly.gif", "img/drone.PNG",
+                "img/flight-control-architecture.png",
+                "img/institute.png", "img/osrbot.png",
+            })
             for target in language_links | set(images):
                 self.assertTrue((ROOT / target).is_file(), f"{name}: {target}")
 

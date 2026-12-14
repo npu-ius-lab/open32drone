@@ -1,10 +1,6 @@
 # Open32Drone
 
 <p align="center">
-    <img src="img/drone.PNG" alt="Full drone view" />
-</p>
-
-<p align="center">
   <strong>
     <a href="./README_zh_CN.md">简体中文</a> &nbsp;|&nbsp;
     <a href="./README.md">English</a>
@@ -13,9 +9,20 @@
 
 **Open32Drone** is an open-source micro-drone platform based on the **ESP32-S3**, designed for robotics education, embedded development, and flight-control research.
 
+<p align="center">
+  <img src="img/open32drone-assembly.gif" width="39%" alt="Open32Drone components separate and reassemble, showing the motors, electronics, battery and four support posts" />
+  <img src="img/drone.PNG" width="52%" alt="Top view of the assembled Open32Drone prototype" />
+</p>
+
 Inspired by [Flix](https://github.com/okalachev/flix/tree/master), the project uses a compact codebase and adds an optical-flow sensor for indoor position and altitude hold.
 
 Open32Drone supports MAVLink and ROS, giving developers an affordable platform to build and extend a micro drone for learning flight control, testing swarm algorithms and studying indoor navigation.
+
+## Flight Control Architecture
+
+<a href="img/flight-control-architecture.png">
+  <img src="img/flight-control-architecture.png" width="100%" alt="Open32Drone flight control architecture showing offboard interfaces, onboard sensing, state estimation, control loops and motor outputs" />
+</a>
 
 ---
 

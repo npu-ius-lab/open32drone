@@ -1,10 +1,6 @@
 # Open32Drone
 
 <p align="center">
-    <img src="img/drone.PNG" alt="整机展示" />
-</p>
-
-<p align="center">
   <strong>
     <a href="./README_zh_CN.md">简体中文</a> &nbsp;|&nbsp;
     <a href="./README.md">English</a>
@@ -13,9 +9,20 @@
 
 **Open32Drone** 是一个基于 **ESP32-S3** 的开源微型无人机平台，面向机器人教学、嵌入式开发与飞行控制研究。
 
+<p align="center">
+  <img src="img/open32drone-assembly.gif" width="39%" alt="Open32Drone 拆分与合拢动画，展示电机、板卡、机腹电池和四根支撑柱" />
+  <img src="img/drone.PNG" width="52%" alt="Open32Drone 原型机俯视实拍" />
+</p>
+
 项目受 [Flix](https://github.com/okalachev/flix/tree/master) 启发，使用较为精简的代码架构，并加入光流传感器，支持室内定点与定高飞行。
 
 Open32Drone 支持 MAVLink 协议与 ROS 接入，让开发者可以用较低成本搭建和扩展自己的微型飞行器，用于学习飞行控制、验证集群算法或研究室内导航。
+
+## 飞控系统架构
+
+<a href="img/flight-control-architecture.png">
+  <img src="img/flight-control-architecture.png" width="100%" alt="Open32Drone 飞控架构图，展示机外接口、机载感知、状态估计、控制回路与电机输出" />
+</a>
 
 ---
 
